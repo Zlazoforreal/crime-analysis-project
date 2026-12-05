@@ -1,4 +1,4 @@
-mport pandas as pd
+import pandas as pd
 
 df = pd.read_csv("/home/chan/crime-analysis-project/data/Processed_Data/crimedataset.csv")
 
